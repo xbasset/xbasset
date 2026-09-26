@@ -10,7 +10,7 @@ Non-fork public repositories and selected open source work I have contributed to
 
 #### 2026
 
-- [Hoomy](https://hoomy.dev) - Open-source AI companion for meaningful progress, with your attention in mind.
+- [Hoomy](https://github.com/xbasset/hoomy-open) - Open-source AI companion for meaningful progress, with your attention in mind.
 - [thegitreporter](https://github.com/xbasset/thegitreporter) - Code-native newspaper for meaningful software change.
 - [scroll-to-learn](https://github.com/xbasset/scroll-to-learn) - Interactive HTML learning experience built around scroll-driven progression.
 
