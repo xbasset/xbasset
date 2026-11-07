@@ -10,6 +10,7 @@ Non-fork public repositories and selected open source work I have contributed to
 
 #### 2026
 
+- [movidius](https://github.com/xbasset/movidius) - Modern Transformers on a 2017 Intel stick: three reproducible experiments with an AI coding agent. [Read the experiment](https://xbasset.com/blog/2026/11/07/des-transformers-recents-sur-une-cle-de-2017/).
 - [Hoomy](https://github.com/xbasset/hoomy-open) - Open-source AI companion for meaningful progress, with your attention in mind.
 - [thegitreporter](https://github.com/xbasset/thegitreporter) - Code-native newspaper for meaningful software change.
 - [scroll-to-learn](https://github.com/xbasset/scroll-to-learn) - Interactive HTML learning experience built around scroll-driven progression.
